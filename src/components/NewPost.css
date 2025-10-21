@@ -1,0 +1,260 @@
+/* New Post Component - Coffee House Theme */
+.new-post-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #356d6f 0%, #2e7a63 50%, #4a9d9d 100%);
+  padding: 100px 20px 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.new-post-wrapper {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.page-title {
+  font-size: 2.5rem;
+  color: #356d6f;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.post-type-selection {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f0f8f8;
+  border-radius: 15px;
+  border: 2px solid #2e7a63;
+}
+
+.post-type-selection label {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #356d6f;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.radio-group {
+  display: flex;
+  gap: 30px;
+  margin-top: 15px;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  color: #2e7a63;
+  cursor: pointer;
+  padding: 10px 20px;
+  background: #e8f5f5;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.radio-label:hover {
+  background: #d1f2f2;
+  border-color: #2e7a63;
+}
+
+.radio-label input[type="radio"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #356d6f;
+}
+
+.radio-label input[type="radio"]:checked + span {
+  font-weight: 600;
+}
+
+.section-heading {
+  font-size: 1.8rem;
+  color: #356d6f;
+  margin: 30px 0 15px;
+  text-align: center;
+}
+
+.conditional-note {
+  background: #f0f8f8;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #2e7a63;
+  color: #2e7a63;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.post-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #356d6f;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 15px;
+  border: 2px solid #2e7a63;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: #f0f8f8;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #356d6f;
+  box-shadow: 0 0 0 3px rgba(53, 109, 111, 0.1);
+  background: #FFFFFF;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.image-upload-section {
+  background: #f0f8f8;
+  padding: 20px;
+  border-radius: 15px;
+  border: 2px dashed #2e7a63;
+}
+
+.file-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.file-display {
+  flex: 1;
+  background: #FFFFFF !important;
+  border: 1px solid #2e7a63 !important;
+}
+
+.browse-btn,
+.upload-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.browse-btn {
+  background: #2e7a63;
+  color: white;
+}
+
+.browse-btn:hover {
+  background: #356d6f;
+  transform: translateY(-2px);
+}
+
+.upload-btn {
+  background: #356d6f;
+  color: white;
+}
+
+.upload-btn:hover {
+  background: #2e7a63;
+  transform: translateY(-2px);
+}
+
+.upload-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.upload-success {
+  color: #2e7a63;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+.post-btn {
+  background: linear-gradient(135deg, #356d6f, #2e7a63);
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(53, 109, 111, 0.3);
+}
+
+.post-btn:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(53, 109, 111, 0.4);
+}
+
+.post-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .new-post-container {
+    padding: 80px 10px 20px;
+  }
+  
+  .new-post-wrapper {
+    padding: 20px;
+  }
+  
+  .page-title {
+    font-size: 2rem;
+  }
+  
+  .radio-group {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .file-input-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .browse-btn,
+  .upload-btn {
+    width: 100%;
+  }
+}
